@@ -6,15 +6,13 @@ Controle de Versões
 
 |  Versão            |  Data              |  Autor             |  Nota de Revisão   |
 |--------------------|--------------------|--------------------|--------------------|
-|                    |                    |                    |                    |
-|--------------------|--------------------|--------------------|--------------------|
-|                    |                    |                    |                    |
+|  1.0               |  16/10/2025        |  Marcelo Vieira    |  Criação da TAP    |
 
 Objetivos deste Projeto
 [Descreva o motivo pelo qual esse documento será usado]
 
-Justificativa do Projeto
-[Explique a justificativa do projeto detalhando objetos mensuráveis e critérios de sucesso relacionados]
+- Justificativa do Projeto  
+Este portfólio será criado com o intuito de tornar mais simples e intuitivo a apresentação de minhas experiencias e habilidades para recrutadores.
 
 Descrição do Projeto e principais requisitos
 [Liste necessidades de negócios, descrição de alto nível do projeto ou requisitos do produto para o qual o projeto é realizado]
