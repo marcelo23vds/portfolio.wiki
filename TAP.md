@@ -12,7 +12,7 @@ O objetivo principal deste documento é formalizar o início do projeto de cria�
 
 ## Justificativa do Projeto
 
-No competitivo mercado de tecnologia, ter um currículo bem escrito é apenas o primeiro passo. Este portfólio será criado com o intuito de tornar mais simples e intuitiva a apresentação de minhas experiências e habilidades para recrutadores. Ele funcionará como uma ferramenta proativa para me destacar, oferecendo uma demonstração prática das minhas competências e centralizando o acesso aos meus projetos e perfis profissionais em um único lugar.
+Este portfólio será criado com o intuito de tornar mais simples e intuitiva a apresentação de minhas experiências e habilidades para recrutadores. Ele funcionará como uma ferramenta para me destacar, oferecendo uma demonstração prática das minhas competências e centralizando o acesso aos meus projetos e experiências em um único lugar.
 
 ## Descrição do Projeto e principais requisitos
 
